@@ -1228,7 +1228,7 @@ window.ALEGI = {
       popular: 90,
       badge: "Nuevo",
       ref: "CH-15",
-      image: "img/blush-good-girl.jpng,
+      image: "img/blush-good-girl.png",
       colors: null,
       sizes: null,
       description: "",
